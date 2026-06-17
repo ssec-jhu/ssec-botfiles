@@ -1,7 +1,6 @@
 # ssec-botfiles
 
-[botfile](https://botfile.org/agents.html) source for SSEC — curated AI-agent
-skills, instructions, and commands, symlinked into each agent's native paths.
+SSEC team-wide AI-agent skills, instructions, and commands.
 
 ## Layout
 
@@ -12,9 +11,7 @@ austerity/
   instructions/  # ambient rules injected into every session
 ```
 
-`austerity` is a plugin bundle (a source can hold several). Components fan out
-to the agents named in the selection for this source in
-`~/.config/botfile/config.toml`.
+`austerity` is a plugin bundle (a source can hold several, austerity is just a thematic header, code-quality with a `/standard` command that checks for a linter, checks it runs as pre-commit hook etc... could be another).
 
 ## Components
 
@@ -32,5 +29,5 @@ steps CI can't do — rulesets, secrets, and the orphan `badges` branch.
 
 ## Usage
 
-After this source is selected in `~/.config/botfile/config.toml`, run
-`botfile sync` to create the symlinks, then invoke `/diy-codecov` in any repo.
+Clone this repo and tell your agent about it should be enough.
+

@@ -1,6 +1,6 @@
 ---
 name: scaffold-python-project
-description: Use when starting a brand-new Python project/repo and scaffolding baseline structure (license, CI, lint/test/security checks, docs, Dockerfile, dependency management). Defaults to cloning the org's https://github.com/ssec-jhu/base-template when the user has no specific preference; otherwise asks which environment/dependency-management and task-orchestration tool they want (uv, tox, poetry, conda+pip, etc.) and generates custom scaffolding for that tool. Trigger phrases: "start a new python project", "scaffold a new python repo", "set up a new python project", "new python project template".
+description: 'Use when starting a brand-new Python project/repo and scaffolding baseline structure (license, CI, lint/test/security checks, docs, Dockerfile, dependency management). Defaults to cloning the org''s https://github.com/ssec-jhu/base-template when the user has no specific preference; otherwise asks which environment/dependency-management and task-orchestration tool they want (uv, tox, poetry, conda+pip, etc.) and generates custom scaffolding for that tool. Trigger phrases: "start a new python project", "scaffold a new python repo", "set up a new python project", "new python project template".'
 ---
 
 # Scaffold a new Python project

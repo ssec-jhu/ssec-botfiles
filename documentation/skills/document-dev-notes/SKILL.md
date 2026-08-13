@@ -1,6 +1,6 @@
 ---
 name: document-dev-notes
-description: Capture developer-facing knowledge for this repo — non-obvious lessons/gotchas found while working on it, best practices to follow, and guidance for extending/maintaining it safely. For future contributors, not end users. Trigger phrases: "document this for future developers", "capture what we learned", "add a dev note about this", "update CONTRIBUTING with this practice".
+description: 'Capture developer-facing knowledge for this repo — non-obvious lessons/gotchas found while working on it, best practices to follow, and guidance for extending/maintaining it safely. For future contributors, not end users. Trigger phrases: "document this for future developers", "capture what we learned", "add a dev note about this", "update CONTRIBUTING with this practice".'
 ---
 
 # Document for developers

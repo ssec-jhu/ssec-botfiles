@@ -1,6 +1,6 @@
 ---
 name: scientific-correctness-review
-description: Review the current diff, or a PR number/branch/path target, specifically for scientific/numerical correctness bugs that generic code review does not target — unit mismatches, array axis/indexing errors, floating-point comparison bugs, statistical mistakes, random-seed/reproducibility issues, and outputs that silently changed after a refactor. Complements /code-review (general bugs + cleanup) rather than replacing it — run both on scientific-software PRs. Trigger phrases: "review for scientific correctness", "check numerical correctness", "did this refactor change the output", "review this science code".
+description: 'Review the current diff, or a PR number/branch/path target, specifically for scientific/numerical correctness bugs that generic code review does not target — unit mismatches, array axis/indexing errors, floating-point comparison bugs, statistical mistakes, random-seed/reproducibility issues, and outputs that silently changed after a refactor. Complements /code-review (general bugs + cleanup) rather than replacing it — run both on scientific-software PRs. Trigger phrases: "review for scientific correctness", "check numerical correctness", "did this refactor change the output", "review this science code".'
 ---
 
 # Scientific correctness review

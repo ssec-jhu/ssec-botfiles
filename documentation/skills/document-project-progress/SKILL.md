@@ -1,6 +1,6 @@
 ---
 name: document-project-progress
-description: Write or update a project-owner-facing summary of progress — what's done, key decisions and why, challenges encountered, and open questions/risks needing the owner's input. For the project owner/stakeholder tracking overall state, distinct from user docs or developer notes. Trigger phrases: "summarize project progress", "write a project status update", "what's the state of this project", "document open questions and decisions".
+description: 'Write or update a project-owner-facing summary of progress — what''s done, key decisions and why, challenges encountered, and open questions/risks needing the owner''s input. For the project owner/stakeholder tracking overall state, distinct from user docs or developer notes. Trigger phrases: "summarize project progress", "write a project status update", "what''s the state of this project", "document open questions and decisions".'
 ---
 
 # Document project progress

@@ -1,6 +1,6 @@
 ---
 name: document-user-guide
-description: Write or update user-facing documentation for this repo/app — README quickstart, installation, usage instructions, CLI/API reference, Sphinx user guide pages. For the person installing/using the software, not contributing to it. Trigger phrases: "write user docs", "update the README for this", "document how to use this", "add usage docs".
+description: 'Write or update user-facing documentation for this repo/app — README quickstart, installation, usage instructions, CLI/API reference, Sphinx user guide pages. For the person installing/using the software, not contributing to it. Trigger phrases: "write user docs", "update the README for this", "document how to use this", "add usage docs".'
 ---
 
 # Document for users

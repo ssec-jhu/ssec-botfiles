@@ -1,6 +1,6 @@
 ---
 name: document-ai-usage
-description: Record how AI tools (e.g. Claude Code) were used to build/maintain this repo, for future developers or users who want to understand what was AI-assisted and how it was done. Trigger phrases: "log how we used claude code", "document our AI workflow for this repo", "add an AI usage note", "record this AI-assisted change".
+description: 'Record how AI tools (e.g. Claude Code) were used to build/maintain this repo, for future developers or users who want to understand what was AI-assisted and how it was done. Trigger phrases: "log how we used claude code", "document our AI workflow for this repo", "add an AI usage note", "record this AI-assisted change".'
 ---
 
 # Document AI usage
